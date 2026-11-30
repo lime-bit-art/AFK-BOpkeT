@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "stallion-tested.tun.ply.gg",
-    "port": 47035,
+    "port": ,
     "version": "",
     "try-creative": false
   },
