@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "UNAMACRAFT.aternos.me",
-    "port": 47035,
+    "ip": "solocloud.site",
+    "port": 25565,
     "version": "",
     "try-creative": false
   },
@@ -19,7 +19,7 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": false,
+      "enabled": true,
       "password": "SoloPlayz"
     },
     "anti-afk": {
@@ -31,8 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "First message",
-        "Second message"
+        "I'm a regular player",
+        "Subscribe to SoloPlayz!",
+        "Want Cheap Premium Server? https://discord.gg/VRMUnDkf95"
       ]
     },
     "chat-log": true,
